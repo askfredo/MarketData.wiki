@@ -1,4 +1,3 @@
-Market Data
 Welcome to the Market Data repository! This repository serves as a rich source of diverse market data in CSV format, ideal for data scientists, analysts, and machine learning practitioners seeking high-quality datasets to train and refine their models.
 
 What's Inside
